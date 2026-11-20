@@ -1,6 +1,6 @@
 cask "deepclean" do
-  version "0.2.7"
-  sha256 "3711b6c03d63c45c7c0304af92313e7513461d8a1865b66d30819ea9badd5f30"
+  version "0.2.8"
+  sha256 "a85752ffe52afaf2f05772eea3fc033bb8a21d302f17d9b0495f14f607abc84e"
 
   url "https://github.com/bunthondev/deep-clean/releases/download/v#{version}/DeepClean-#{version}.zip"
   name "DeepClean"
